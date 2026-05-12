@@ -1,0 +1,16 @@
+node_modules
+dist
+coverage
+.env
+*.log
+uploads/*
+!uploads/.gitkeep
+!uploads/original
+!uploads/matted
+!uploads/output
+uploads/original/*
+uploads/matted/*
+uploads/output/*
+!uploads/original/.gitkeep
+!uploads/matted/.gitkeep
+!uploads/output/.gitkeep

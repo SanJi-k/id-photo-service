@@ -1,4 +1,7 @@
 # id-photo-service
+This is a backen project.
+
+# id-photo-service
 
 小程序标准证件照生成后端 MVP，支持上传照片、抠图占位处理、选择背景色和尺寸、预览、下载。
 
